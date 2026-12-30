@@ -1,0 +1,26 @@
+{
+  "ticker": "EXMP",
+  "direction": "up",
+  "now": "2026-03-12T11:20:00",
+  "articles": [
+    {
+      "headline": "Example Corp raises full-year guidance after record quarter",
+      "summary": "Revenue grew 41% year over year; the company lifted its outlook for the full year.",
+      "source": "PressRelease",
+      "published": "2026-03-12T07:05:00"
+    },
+    {
+      "headline": "10 stocks moving in today's session",
+      "summary": "Example Corp leads gainers in mid-day trading.",
+      "source": "MarketWire",
+      "published": "2026-03-12T11:00:00"
+    }
+  ],
+  "model_answer": {
+    "sentiment": "positive",
+    "confidence": 86,
+    "catalyst_type": "earnings",
+    "reason": "Record quarter and raised guidance, released this morning.",
+    "warning_flags": []
+  }
+}
