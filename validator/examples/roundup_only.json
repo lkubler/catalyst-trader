@@ -1,0 +1,20 @@
+{
+  "ticker": "EXMP",
+  "direction": "up",
+  "now": "2026-03-12T11:20:00",
+  "articles": [
+    {
+      "headline": "Top movers: tech names rally into lunch",
+      "summary": "Example Corp is among the biggest gainers.",
+      "source": "MarketWire",
+      "published": "2026-03-12T11:10:00"
+    },
+    {
+      "headline": "3 growth stocks that pass the quality screen",
+      "summary": "Example Corp makes the list again.",
+      "source": "Blog",
+      "published": "2026-03-12T09:30:00"
+    }
+  ],
+  "model_answer": {}
+}
